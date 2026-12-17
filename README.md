@@ -15,17 +15,17 @@ My goal is to strengthen my programming fundamentals and gradually build real-wo
 ## 📚 Repository Structure
 
 | Folder | Topics |
-|---|---|
+|----------------------------|----------------------------------|
 | 01_Python_Basics           | Variables, Data Types, Operators |
-| 02_Conditional_Statements  | If, Else, Elif |
-| 03_Loops                   | For Loop, While Loop |
-| 04_Strings | String Operations |
-| 05_Lists_Tuples_Sets | Python Collections |
-| 06_Functions | Functions and Arguments |
-| 07_OOP | Classes and Objects |
-| 08_File_Handling | Reading and Writing Files |
-| 09_Mini_Projects | Beginner Python Projects |
-| 10_Advanced_Projects | Practical Applications |
+| 02_Conditional_Statements  | If, Else, Elif                   |
+| 03_Loops                   | For Loop, While Loop             |
+| 04_Strings                 | String Operations                |
+| 05_Lists_Tuples_Sets       | Python Collections               |
+| 06_Functions               | Functions and Arguments          | 
+| 07_OOP                     | Classes and Objects              |
+| 08_File_Handling           | Reading and Writing Files        |
+| 09_Mini_Projects           | Beginner Python Projects         |
+| 10_Advanced_Projects       | Practical Applications           |
 
 ## 🛠️ Technologies
 
